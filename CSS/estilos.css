@@ -1,0 +1,95 @@
+#body {
+  background-color: rgba(77, 3, 100, 0.288);
+}
+
+#header {
+  background-color: #f1d0f4;
+  border-radius: 20px;
+  width: 600px;
+  min-height: 650px;
+  padding-bottom: 60px;
+  margin: 0 auto;
+  border: 2px solid rgb(164, 84, 180);
+  box-shadow: 5px 5px 10px gray;
+  margin-top: 50px;
+  font-family: "Nunito";
+}
+
+input {
+  background-color: #e2d2e6;
+  border-radius: 5px;
+  width: 450px;
+  height: 40px;
+  margin-top: 25px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  font-family: "Nunito";
+}
+
+button.add {
+  width: 100px;
+  height: 30px;
+  background-color: #cca7d3;
+  border-radius: 5%;
+  font-family: "Nunito";
+  cursor: pointer;
+}
+
+h2 {
+  margin-top: 50px;
+  margin-left: 34%;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  height: 60px;
+  width: 570px;
+  box-shadow: 0px 0px 10px gray;
+  border-radius: 5px;
+  margin-left: 15px;
+  margin-top: 15px;
+}
+
+.item_feito {
+  background-color: #d0bcd4;
+}
+
+.item_feito .item_tarefa {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.item_icone {
+  flex: 5px;
+  text-align: center;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.item_tarefa {
+  flex: 250px;
+  font-family: "Nunito";
+}
+
+.item_botao {
+  flex: 5px;
+  text-align: center;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.delete {
+  flex: 5px;
+  text-align: center;
+  font-size: 1rem;
+  background-color: transparent;
+  border: transparent;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.delete:hover {
+  background-color: #dbc5df;
+  border-radius: 50%;
+}
